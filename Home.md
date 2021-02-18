@@ -1,1 +1,1 @@
-Welcome to the es-y wiki!
+Welcome to the `es-y` wiki! Here you'll find a deeper dive into specific functionality. Please view the table of contents on the right!
