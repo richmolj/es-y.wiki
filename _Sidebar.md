@@ -28,9 +28,6 @@
    3. ["Sunspot" pattern](Results#sunspot-pattern)
 4. [Multisearch](Multisearch)
 5. [GraphQL Integration](GraphQL-Integration)
-6. [BGov Cookbooks](BGov-Cookbooks)
-   1. [Autocompletes](BGov-cookbooks#autocompletes)
-   2. [Hierarchical Autocompletes](BGov-Cookcooks#hierarchical-autocompletes)
 7. Why not raw ES payload?
 10. List data?
 11. Roadmap / TODO ?
